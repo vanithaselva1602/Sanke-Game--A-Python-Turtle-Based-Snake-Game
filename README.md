@@ -15,4 +15,4 @@ The goal of the game is simple — control the snake, eat the food, and grow you
 ## ▶ How to Run the Game
 1. Download or clone this repository:
    ```bash
-   
+  gitclone https://github.com/vanithaselva1602/Sanke-Game--A-Python-Turtle-Based-Snake-Game.git
